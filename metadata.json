@@ -1,0 +1,6 @@
+{
+  "name": "Daily Fit",
+  "description": "Daily Fit by Misnah - Premium routine manager, habit tracker, faith assistant, and productivity coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
